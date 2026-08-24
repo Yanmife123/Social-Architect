@@ -1,0 +1,40 @@
+<svg viewBox="0 0 650 280" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="650" height="280" fill="#0D0D0D"/>
+
+  <!-- PORTFOLIO wordmark -->
+  <text x="30" y="105"
+        font-family="'Baloo 2','Varela Round','Arial Rounded MT Bold',sans-serif"
+        font-weight="800"
+        font-size="80"
+        letter-spacing="-1.5">
+    <tspan fill="#FFFFFF">PORT</tspan><tspan fill="#F5A400">FOLIO</tspan>
+  </text>
+
+  <!-- name subtitle -->
+  <text x="335" y="130"
+        font-family="'Poppins','Arial',sans-serif"
+        font-weight="600"
+        font-size="18"
+        letter-spacing="0.5"
+        fill="#FFFFFF">Simeon Emmanuella Racheal</text>
+
+  <!-- Social Architect logo, centered lower -->
+  <g transform="translate(225,180)">
+    <rect x="0" y="5" width="46" height="46" rx="8" fill="#FFFFFF"/>
+    <path d="M23 10 L44 27 L23 44 L2 27 Z" fill="#0D0D0D"/>
+    <path d="M15 27 a8 8 0 1 1 8 8 l-3 3 l3 -6 a5 5 0 1 0 -5 -5 z" fill="#FFFFFF"/>
+
+    <text x="58" y="24"
+          font-family="'Poppins','Arial',sans-serif"
+          font-weight="700"
+          font-size="18"
+          letter-spacing="1"
+          fill="#FFFFFF">Social</text>
+    <text x="58" y="45"
+          font-family="'Poppins','Arial',sans-serif"
+          font-weight="700"
+          font-size="18"
+          letter-spacing="1"
+          fill="#FFFFFF">Architect</text>
+  </g>
+</svg>
