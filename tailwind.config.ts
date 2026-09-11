@@ -18,7 +18,7 @@ const config: Config = {
         line: "rgba(247,245,241,0.1)",
       },
       fontFamily: {
-        display: ["var(--font-baloo)", "sans-serif"],
+        display: ["var(--font-syne)", "sans-serif"],
         sans: ["var(--font-inter)", "sans-serif"],
       },
       borderRadius: {

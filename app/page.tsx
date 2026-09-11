@@ -1,23 +1,31 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import ResultsProof from "@/components/ResultsProof";
-import Services from "@/components/Services";
+import About from "@/components/About";
+import FeaturedWork from "@/components/FeaturedWork";
+import Capabilities from "@/components/Capabilities";
 import Experience from "@/components/Experience";
+import ResultsProof from "@/components/ResultsProof";
 import Tools from "@/components/Tools";
+import Education from "@/components/Education";
 import ContactCta from "@/components/ContactCta";
 import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main>
+    <>
       <Navbar />
-      <Hero />
-      <ResultsProof />
-      <Services />
-      <Experience />
-      <Tools />
-      <ContactCta />
+      <main className="w-full pt-20">
+        <Hero />
+        <About />
+        <FeaturedWork />
+        <Capabilities />
+        <Experience />
+        <ResultsProof />
+        <Tools />
+        <Education />
+        <ContactCta />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }
