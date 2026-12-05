@@ -14,13 +14,13 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="w-full pt-20">
+      <main id="main-content" tabIndex={-1}>
         <Hero />
-        <About />
         <FeaturedWork />
-        <Capabilities />
-        <Experience />
         <ResultsProof />
+        <Capabilities />
+        <About />
+        <Experience />
         <Tools />
         <Education />
         <ContactCta />

@@ -1,53 +1,42 @@
-export const heroStats = [
-  { value: "4", suffix: "+", label: "Years Track Record" },
-  { value: "6", suffix: "x", label: "Industry Sectors" },
-  { value: "100", suffix: "%", label: "Measurable ROI Focus" },
-];
-
 export const pillars = [
   {
-    icon: "psychology",
-    title: "1. Strategic Clarity",
+    title: "Strategic Clarity",
     description:
       "Deep audience insights, persona architecture & authentic voice alignment.",
   },
   {
-    icon: "auto_stories",
-    title: "2. Compelling Stories",
+    title: "Compelling Stories",
     description:
       "Elevated graphics, retention carousels & high-conversion copy.",
   },
   {
-    icon: "all_inclusive",
-    title: "3. Sustainable Systems",
+    title: "Sustainable Systems",
     description:
       "Repeatable calendar cadence, automation & pipeline conversion workflows.",
   },
 ];
 
 type CaseStudy = {
-  label: string;
+  category: string;
   title: string;
-  subtitle?: string;
+  summary: string;
+  cover: string;
+  coverAlt: string;
   tags: string[];
   highlight?: string;
   items?: {
     image: string;
     title: string;
-    note: string;
-    badge: string;
     description: string;
   }[];
   slides?: {
     image: string;
-    eyebrow: string;
     title: string;
     description: string;
   }[];
   brands?: {
     image: string;
     bg: string;
-    eyebrow: string;
     title: string;
     description: string;
   }[];
@@ -55,62 +44,57 @@ type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
-    label: "Case Study 01",
-    title: "Instagram Page Revamps & Visual Overhauls",
-    subtitle: "Client Platforms: Redone Studios & Official Engiee",
+    title: "Instagram profile redesigns",
+    category: "Profile strategy",
+    summary: "A clearer path from discovery to booking for Official Engiee and Redone Studios.",
+    cover: "/case-studies/redone-studios-revamp.jpg",
+    coverAlt: "Redone Studios Instagram profile redesign",
     tags: ["Profile Architecture", "Bio Optimization", "Story Highlights"],
     highlight: "+140% Profile Visits",
     items: [
       {
         image: "/case-studies/engiee-revamp.jpg",
         title: "Official Engiee Revamp",
-        note: "Custom highlighted icons, bio CTA restructure & pinned showcases",
-        badge: "Revamp Verified",
         description:
           "Refined the artist/creator profile by introducing consistent typography, branded highlight covers (Bookings, Flyers, Studio Session), and pinned priority conversion reels.",
       },
       {
         image: "/case-studies/redone-studios-revamp.jpg",
         title: "Redone Studios Revamp",
-        note: "Production studio profile redesign, link-in-bio & grid visual rhythm",
-        badge: "Revamp Verified",
         description:
           "Transformed an unstructured timeline into a sleek production portfolio with standardized story icons (About Us, Contact, CEO, Podcasts) and cinematic grid banners.",
       },
     ],
   },
   {
-    label: "Case Study 02",
-    title: "'The Social Architect' Thought Leadership & Carousel Engine",
-    subtitle:
-      "High-Retention Viral Formats, Myth-Busting Carousels & Funnel Systems",
+    title: "The Social Architect carousels",
+    category: "Content marketing",
+    summary: "Educational content for founders navigating engagement, visibility, and conversion.",
+    cover: "/case-studies/carousel-contents-conversions.jpg",
+    coverAlt: "From Contents to Conversions carousel cover",
     tags: ["Carousel Framework", "Educational Hooks"],
     highlight: "High Saves & Shares",
     slides: [
       {
         image: "/case-studies/carousel-contents-conversions.jpg",
-        eyebrow: "Service Anchor",
         title: "From Contents to Conversions",
         description:
           "Signature positioning asset outlining full-suite management offerings.",
       },
       {
         image: "/case-studies/carousel-face.jpg",
-        eyebrow: "Myth vs Fact #01",
         title: "Showing Your Face Online",
         description:
           "Debunking faceless brand fallacies to double personal brand trust.",
       },
       {
         image: "/case-studies/carousel-virality.jpg",
-        eyebrow: "Myth vs Fact #02",
         title: "Virality vs Value-Driven",
         description:
           "Explaining algorithmic reach and hashtag realities to founders.",
       },
       {
         image: "/case-studies/carousel-followers.jpg",
-        eyebrow: "Myth vs Fact #03",
         title: "Followers vs Engagement",
         description:
           "Shifting client attention from vanity metrics to active community dialogue.",
@@ -118,16 +102,16 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    label: "Case Study 03",
-    title: "Brand Identity Systems, Launches & Client Collateral",
-    subtitle:
-      "Identity marks, editorial direction, podcast branding, and product rollouts",
+    title: "Brand identity & launches",
+    category: "Creative direction",
+    summary: "Brand and campaign assets spanning skincare, agency services, and podcast media.",
+    cover: "/case-studies/iremis-cosmetics.jpg",
+    coverAlt: "Iremi’s Cosmetics brand artwork",
     tags: ["Creative Direction", "Brand Positioning", "Cosmetics, Agency, Media"],
     brands: [
       {
         image: "/case-studies/iremis-cosmetics.jpg",
         bg: "#000000",
-        eyebrow: "Beauty & Retail",
         title: "Iremi's Cosmetics",
         description:
           "Social media management, pure skincare messaging, customer care & reels.",
@@ -135,7 +119,6 @@ export const caseStudies: CaseStudy[] = [
       {
         image: "/case-studies/perfectionbiz.jpg",
         bg: "#0B2559",
-        eyebrow: "Digital Agency",
         title: "PerfectionBiz Agency",
         description:
           "Multi-client campaign scaling, ad design, and content editorial systems.",
@@ -143,7 +126,6 @@ export const caseStudies: CaseStudy[] = [
       {
         image: "/case-studies/nccp-media.jpg",
         bg: "#1A1A1E",
-        eyebrow: "Broadcast & Community",
         title: "NCCP Media Network",
         description:
           "Podcast audience building, episode promotions & community advocacy.",
@@ -151,7 +133,6 @@ export const caseStudies: CaseStudy[] = [
       {
         image: "/logo/social-architect.svg",
         bg: "#FFFFFF",
-        eyebrow: "Master Brand",
         title: "The Social Architect",
         description:
           "Comprehensive strategic framework applied to cross-industry client accounts.",
@@ -263,81 +244,42 @@ export const experience = [
   },
 ];
 
-type Metric = {
-  icon: string;
-  label: string;
-  value: string;
-  title: string;
-  description: string;
-  kind: "sparkline" | "ring" | "progress" | "text-pair" | "pulse";
-  ringLabel?: string;
-  progress?: number;
-  left?: string;
-  right?: string;
-  pulseLabel?: string;
-};
-
-export const metrics: Metric[] = [
+export const metrics = [
   {
-    icon: "trending_up",
-    label: "Audience Lift",
     value: "Increased",
     title: "Audience Engagement",
     description:
       "Across multiple client accounts through strategic content planning, humanized narratives, and audience-focused campaigns.",
-    kind: "sparkline",
   },
   {
-    icon: "visibility",
-    label: "Market Recall",
-    value: "Enhanced",
+    value: "+85% Recall Index",
     title: "Brand Visibility",
     description:
       "Built consistent, memorable visual and written presence that established authority in beauty, real estate, and agency realms.",
-    kind: "ring",
-    ringLabel: "+85% Recall Index",
   },
   {
-    icon: "savings",
-    label: "Spend Efficiency",
     value: "Reduced 38%",
     title: "Advertising Waste",
     description:
       "Better audience segmentation, continuous creative variation testing, and budget reallocation toward verified winning ad sets.",
-    kind: "progress",
-    progress: 80,
   },
   {
-    icon: "leaderboard",
-    label: "Pipeline Value",
     value: "Scalable",
     title: "Lead Generation",
     description:
       "Directly supported client sales pipelines with targeted organic nurture funnels and precision paid acquisition campaigns.",
-    kind: "text-pair",
-    left: "High-Intent Leads",
-    right: "Proven Inflow",
   },
   {
-    icon: "groups",
-    label: "Retention",
     value: "Active",
     title: "Online Communities",
     description:
       "Fostered real conversation, loyalty, repeat orders, and organic brand advocacy instead of dormant follower counts.",
-    kind: "pulse",
-    pulseLabel: "High Dialogue Velocity",
   },
   {
-    icon: "sync_saved_locally",
-    label: "Omnichannel",
     value: "5 Platforms",
     title: "Consistency Unified",
     description:
       "Coordinated brand perception across Instagram, TikTok, Meta platforms, and LinkedIn without fragmented messaging.",
-    kind: "text-pair",
-    left: "5 Ecosystems",
-    right: "1 Unified Voice",
   },
 ];
 
@@ -382,30 +324,5 @@ export const education = {
 
 export const contact = {
   email: "connect@simeonemmanuella.com",
-  whatsapp: "+234 812 676 6155",
   whatsappHref: "https://wa.me/2348126766155",
-  socials: [
-    { label: "LinkedIn", href: "https://linkedin.com" },
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "TikTok", href: "https://tiktok.com" },
-  ],
 };
-
-export const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Capabilities", href: "#capabilities" },
-  { label: "Selected Work", href: "#featured-work", featured: true },
-  { label: "Experience", href: "#experience" },
-  { label: "Proof & ROI", href: "#proof" },
-  { label: "Contact", href: "#contact" },
-];
-
-export const marqueeItems = [
-  "Brand Narrative Architecture",
-  "Multi-Platform Ecosystems",
-  "Meta Ads & ROAS Precision",
-  "Editorial Content Engines",
-  "High-Retention Community Systems",
-  "Measurable Funnel Conversions",
-  "4+ Years Steering Growth",
-];
