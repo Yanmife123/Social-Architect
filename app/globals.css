@@ -403,6 +403,93 @@ body {
   color: var(--color-sun);
 }
 
+.about-section {
+  background:
+    radial-gradient(ellipse at 91% 4%, #ffdac3 0%, transparent 44%),
+    #fff5ea;
+}
+
+.about-title {
+  color: #182349;
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 7vw, 6.5rem);
+  line-height: 0.92;
+  letter-spacing: -0.075em;
+}
+
+.about-title em {
+  color: #2b41bd;
+}
+
+.about-lead {
+  color: #182349;
+}
+
+.about-copy {
+  color: #413a4f;
+}
+
+.about-conclusion {
+  border-inline-start: 3px solid #2b41bd;
+  padding-inline-start: 1rem;
+  color: #182349;
+}
+
+.about-portraits {
+  position: relative;
+  isolation: isolate;
+  justify-self: center;
+  width: min(100%, 32rem);
+  aspect-ratio: 1 / 1.06;
+  overflow: hidden;
+  border: 1px solid #182349;
+  background:
+    repeating-linear-gradient(90deg, transparent 0 2.55rem, #bdc9ff22 2.55rem 2.6rem),
+    radial-gradient(circle at 68% 30%, #5e74f0, #2b41bd 52%, #182349 96%);
+  box-shadow: 0.65rem 0.65rem #ffbf9e;
+}
+
+.about-portraits::before {
+  position: absolute;
+  inset: 8% 13%;
+  border: 1px solid #cfdaff82;
+  border-radius: 50%;
+  rotate: -23deg;
+  pointer-events: none;
+  content: "";
+}
+
+.about-photo {
+  position: absolute;
+  aspect-ratio: 2 / 3;
+  outline: clamp(0.18rem, 0.75vw, 0.42rem) solid #fff4e5;
+  background: #3f4358;
+  box-shadow: 0 0.7rem 1.6rem #10173577;
+}
+
+.about-photo-mono {
+  --photo-entry-x: -44%;
+  --photo-entry-y: 18%;
+  --photo-entry-turn: -17deg;
+  --photo-angle: -7deg;
+  top: 9%;
+  left: 8%;
+  width: 49%;
+  rotate: var(--photo-angle);
+}
+
+.about-photo-color {
+  --photo-entry-x: 50%;
+  --photo-entry-y: -13%;
+  --photo-entry-turn: 19deg;
+  --photo-angle: 7deg;
+  --photo-delay: 130ms;
+  right: 7%;
+  bottom: 8%;
+  width: 46%;
+  rotate: var(--photo-angle);
+}
+
 .contact-panel {
   background:
     radial-gradient(ellipse at 100% 5%, #a436a9 0%, transparent 50%),
@@ -513,6 +600,34 @@ body {
   to { opacity: 1; translate: 0; }
 }
 
+@keyframes about-photo-in {
+  from {
+    opacity: 0.3;
+    translate: var(--photo-entry-x) var(--photo-entry-y);
+    rotate: var(--photo-entry-turn);
+    scale: 0.82;
+    clip-path: inset(15% 10% 15% 10%);
+  }
+  to {
+    opacity: 1;
+    translate: 0;
+    rotate: var(--photo-angle);
+    scale: 1;
+    clip-path: inset(-1rem);
+  }
+}
+
+@keyframes about-light-pass {
+  0%, 27% { opacity: 0; translate: -130% 0; }
+  44% { opacity: 0.75; }
+  100% { opacity: 0; translate: 420% 0; }
+}
+
+@keyframes about-paragraph-in {
+  from { opacity: 0.45; translate: 0 1rem; }
+  to { opacity: 1; translate: 0; }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .navigation-shell {
     animation: rise-in 470ms cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -594,6 +709,25 @@ body {
   .portrait-orbit > span { animation: orbit-travel 6s 1200ms linear infinite; }
   .availability-dot { animation: availability-pulse 1.4s 1350ms ease-out 2; }
   body:not(:has(.motion-control input:checked)) {
+    & .about-portraits[data-reveal-playing] .about-photo {
+      animation: about-photo-in 980ms var(--photo-delay, 0ms) cubic-bezier(0.21, 0.8, 0.21, 1) both;
+    }
+
+    & .about-portraits[data-reveal-playing]::after {
+      position: absolute;
+      inset: -15% auto -15% 0;
+      width: 40%;
+      transform: skewX(-22deg);
+      background: linear-gradient(90deg, transparent, #fff0dd90, transparent);
+      animation: about-light-pass 1250ms cubic-bezier(0.32, 0.7, 0.33, 1) both;
+      pointer-events: none;
+      content: "";
+    }
+
+    & [data-display-reveal="about-paragraph-in"][data-reveal-playing] {
+      animation: about-paragraph-in 620ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+    }
+
     & .project-cover[data-reveal-playing]::before,
     & .project-cover[data-reveal-playing]::after {
       position: absolute;

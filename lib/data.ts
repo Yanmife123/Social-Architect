@@ -1,21 +1,3 @@
-export const pillars = [
-  {
-    title: "Strategic Clarity",
-    description:
-      "Deep audience insights, persona architecture & authentic voice alignment.",
-  },
-  {
-    title: "Compelling Stories",
-    description:
-      "Elevated graphics, retention carousels & high-conversion copy.",
-  },
-  {
-    title: "Sustainable Systems",
-    description:
-      "Repeatable calendar cadence, automation & pipeline conversion workflows.",
-  },
-];
-
 type CaseStudy = {
   category: string;
   title: string;

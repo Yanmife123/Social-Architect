@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Simeon Emmanuella Racheal | The Social Architect",
+  title: "Emmanuella Simeon Racheal | The Social Architect",
   description:
-    "Explore the work of Simeon Emmanuella Racheal, a social media strategist, content marketer, and community manager.",
+    "Explore the work of Emmanuella Simeon Racheal, a social media manager and digital marketing professional.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

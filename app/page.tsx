@@ -16,10 +16,10 @@ export default function Home() {
       <Navbar />
       <main id="main-content" tabIndex={-1}>
         <Hero />
+        <About />
         <FeaturedWork />
         <ResultsProof />
         <Capabilities />
-        <About />
         <Experience />
         <Tools />
         <Education />

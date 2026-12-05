@@ -11,7 +11,7 @@ export default function Hero() {
             <span className="headline-mask"><em className="hero-highlight">builds community.</em></span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted sm:text-lg">
-            I&apos;m <strong className="font-semibold text-text">Simeon Emmanuella Racheal</strong>, a social media strategist with 4+ years helping brands connect with their audiences and turn engagement into growth.
+            I&apos;m <strong className="font-semibold text-text">Emmanuella Simeon Racheal</strong>, a social media manager and digital marketing professional with over four years of experience helping brands grow their presence online.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href="#featured-work" className="action action-primary">
@@ -28,17 +28,17 @@ export default function Hero() {
         <figure className="hero-portrait relative p-3 sm:p-4">
           <div className="portrait-window relative aspect-[5/6] overflow-hidden bg-line">
             <Image
-              src="/pics1.jpeg"
-              alt="Simeon Emmanuella Racheal smiling in a white dress"
+              src="/portrait-emmanuella.jpg"
+              alt="Emmanuella Simeon Racheal smiling in a white shirt"
               fill
               preload
               sizes="(min-width: 1200px) 475px, (min-width: 768px) 45vw, 90vw"
-              className="object-cover object-[center_34%]"
+              className="object-cover object-[center_38%]"
             />
           </div>
           <span className="portrait-orbit" aria-hidden="true"><span /></span>
           <figcaption className="portrait-caption relative flex flex-wrap items-center justify-between gap-x-3 gap-y-2 px-1 pt-3">
-            <span className="font-display text-lg leading-tight">Simeon Emmanuella Racheal</span>
+            <span className="font-display text-lg leading-tight">Emmanuella Simeon Racheal</span>
             <label className="motion-control items-center gap-1.5 border border-white/50 px-2 py-1 text-xs font-semibold">
               <input type="checkbox" className="size-3.5 accent-accent" />
               Pause motion

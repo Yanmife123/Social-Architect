@@ -1,7 +1,7 @@
 const links = [
+  { label: "About", href: "#about" },
   { label: "Work", href: "#featured-work" },
   { label: "Services", href: "#capabilities" },
-  { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
 ];
 
