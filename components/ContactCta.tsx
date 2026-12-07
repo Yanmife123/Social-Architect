@@ -10,15 +10,20 @@ export default function ContactCta() {
           <p className="mt-4 max-w-md text-sm leading-relaxed text-lilac sm:text-base">
             I&apos;m available for full-time roles, ongoing partnerships, and freelance projects.
           </p>
-          <a href={`mailto:${contact.email}`} className="mt-5 inline-block max-w-full break-all text-sm underline underline-offset-4">
-            {contact.email}
-          </a>
+          <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm underline-offset-4">
+            <a href={`mailto:${contact.email}`} className="break-all underline">
+              {contact.email}
+            </a>
+            <a href={`tel:${contact.phoneInternational}`} className="underline">
+              {contact.phoneDisplay}
+            </a>
+          </div>
         </div>
         <div className="flex flex-wrap gap-3">
           <a href={`mailto:${contact.email}`} className="action bg-sun text-plum hover:bg-on-accent">
             Email me <span aria-hidden="true">↗</span>
           </a>
-          <a href={contact.whatsappHref} target="_blank" rel="noopener" className="action contact-outline hover:bg-white/10">
+          <a href={`https://wa.me/${contact.phoneInternational.slice(1)}`} target="_blank" rel="noopener" className="action contact-outline hover:bg-white/10">
             WhatsApp <span aria-hidden="true">↗</span>
           </a>
         </div>

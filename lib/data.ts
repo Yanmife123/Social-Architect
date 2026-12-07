@@ -305,6 +305,7 @@ export const education = {
 };
 
 export const contact = {
-  email: "connect@simeonemmanuella.com",
-  whatsappHref: "https://wa.me/2348126766155",
+  email: "thesocialarchitect67@gmail.com",
+  phoneDisplay: "09064833150",
+  phoneInternational: "+2349064833150",
 };
